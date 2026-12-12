@@ -10,7 +10,7 @@ yet shipped or measured). The labels are dull on purpose.
 
 ## Measured corpora, archived and citable
 
-Three repositories, each one a question nobody had published measurements for. Every cell
+Three repositories, each one a question I wanted measured rather than estimated. Every cell
 is a script plus its captured output, versions pinned per cell, and each carries a
 `PRIOR-ART.md` recording what published work already covers. Those files have demoted my
 own claims more than once, which is why they exist. All three are indexed with their
@@ -76,6 +76,8 @@ output shipped next to the claims.
 [carrdigital.dev/writing](https://carrdigital.dev/writing/), accuracy-first, every article
 with a provenance section separating what I measured from what I am citing.
 
+- [RSA didn't break this week](https://carrdigital.dev/writing/rsa-didnt-break-this-week/)
+- [The cipher that outlived its key](https://carrdigital.dev/writing/the-cipher-that-outlived-its-key/)
 - [Two clocks on the same internet](https://carrdigital.dev/writing/two-clocks-on-the-same-internet/)
 - [The check stops at the leaf](https://carrdigital.dev/writing/the-check-stops-at-the-leaf/)
 - [The 87-byte certificate](https://carrdigital.dev/writing/the-87-byte-certificate/)
