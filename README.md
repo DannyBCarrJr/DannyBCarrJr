@@ -1,6 +1,6 @@
 # Danny B. Carr, Jr.
 
-Security engineer working in PKI and certificate lifecycle automation, currently spending
+Principal security engineer working in PKI and certificate lifecycle automation, currently spending
 most of my attention on post-quantum migration.
 
 I publish measurements rather than opinions. Every claim in my work is labeled **Verified**
